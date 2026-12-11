@@ -1,0 +1,27 @@
+name: staticfile-buildpack
+version: 1.6.43
+commit_hash: 4e4e4ae
+uncommitted_changes: false
+jobs:
+- name: staticfile-buildpack
+  version: 3f689331815f880fb7ec0f14b452c31a45d1917e668f1f9399d7fe860a6ce7b6
+  fingerprint: 3f689331815f880fb7ec0f14b452c31a45d1917e668f1f9399d7fe860a6ce7b6
+  sha1: sha256:b9da895fc5c33ed747e67691730cdd0a88de81ec5f33c1a4a699501f333f2164
+  packages:
+  - staticfile-buildpack-cflinuxfs5
+  - staticfile-buildpack-cflinuxfs4
+packages:
+- name: staticfile-buildpack-cflinuxfs4
+  version: f0ec08bf7d98887474cd2cb48736757d1ef53485e0141eb705f64ca065473c2e
+  fingerprint: f0ec08bf7d98887474cd2cb48736757d1ef53485e0141eb705f64ca065473c2e
+  sha1: sha256:92b7c7d48bbcb006c8ced47b18044783aadae7ab523cf1657c3b52db3ef329e0
+  dependencies: []
+- name: staticfile-buildpack-cflinuxfs5
+  version: b7f0d5d99da24ae466f7c12fa723206c2f9c4f0e87825866b5540b2a6ac4704d
+  fingerprint: b7f0d5d99da24ae466f7c12fa723206c2f9c4f0e87825866b5540b2a6ac4704d
+  sha1: sha256:42f5a4244c5fb080870995861524387dbb58812270567ebfa417cf22e5d681e9
+  dependencies: []
+license:
+  version: 415e3b1a4415a14628e5fe1b59d90fec3c8124387c07b8d3298eaf09958360b9
+  fingerprint: 415e3b1a4415a14628e5fe1b59d90fec3c8124387c07b8d3298eaf09958360b9
+  sha1: sha256:a8cd5e5cd2bfe137dd7ad5645909ea11ad55e8db9bf8c09cc3fcd7f043745342
