@@ -1,8 +1,8 @@
-staticfile-buildpack/staticfile_buildpack-cflinuxfs4-v1.6.42.zip:
-  size: 6406949
-  object_id: 3c71675d-f765-4bb3-4ab1-98952d7cfdaf
-  sha: sha256:b73516879b660a729e49e7744c335a91188960fb5fb4a81954b22944cb7b64d0
-staticfile-buildpack/staticfile_buildpack-cflinuxfs5-v1.6.42.zip:
-  size: 6406961
-  object_id: 4d03d0de-15f9-45d0-5eef-775a27d1cd6a
-  sha: sha256:188b9218d00c64883359874b25b3b6770943f02420185f1b1289e5c24e25a3c4
+staticfile-buildpack/staticfile_buildpack-cflinuxfs4-v1.6.43.zip:
+  size: 6406945
+  object_id: fe85ba48-ac9f-4492-6c52-d43f4ec26296
+  sha: sha256:489fc03e4d6f4529e834015337b17cdee792814816c67910b86ce99fe194e32d
+staticfile-buildpack/staticfile_buildpack-cflinuxfs5-v1.6.43.zip:
+  size: 6406946
+  object_id: 8bdea943-39ea-44b1-6644-649b447ab440
+  sha: sha256:526bd2191191c8fb56412435a138e15bef76e92f7ee105789bd5e499b52feb63
